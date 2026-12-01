@@ -442,7 +442,7 @@ if(!state.bookings)state.bookings={};
 var lastFin=null,adcsId=null,baseFin=null,baseNotif=null;
 var CHK='<svg viewBox="0 0 20 20" fill="none"><path d="M4 10.5l4 4 8-9" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var COL={blue:'#1a9ed4',amber:'#d97706',green:'#16a34a',purple:'#7c3aed',red:'#e63946',orange:'#ea580c'};
-var PLAN=[{"fromNotif":15,"day":"≤ 15 j","accent":"red","now":false,"title":"Restituer votre permis — 1ʳᵉ action","tag":["À faire en premier","red"],"desc":"Rendez votre titre physique dans les 15 jours suivant la notification de votre arrêté préfectoral de suspension (Réf 3F). Le chrono de votre suspension ne démarre qu'à partir de cette restitution.","demarches":[{"t":"Restituer votre titre physique","x":"Rendez votre permis à la préfecture ou aux forces de l'ordre, dans les 15 jours suivant la réception de l'arrêté (Réf 3F). Conservez impérativement le récépissé de remise.","tags":[["Récépissé à garder","red"]],"docs":[]}]},{"off":-37,"day":"J−37","accent":"blue","now":false,"title":"Lancement & constitution du dossier","tag":["Départ","blue"],"desc":"Vous créez votre dossier et lancez toutes les prises de rendez-vous.","demarches":[{"t":"Créer votre compte ANTS","x":"Sur ants.gouv.fr, créez votre compte (ou via FranceConnect) et accédez à votre espace.","tags":[["En ligne","blue"]],"docs":[]},{"t":"Lancer la demande de titre","x":"« Demande de titre suite à une mesure de restriction ou de suspension » — Motif : Fin de suspension. Dossier « en attente ».","tags":[["En ligne","blue"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"Justificatif de domicile < 6 mois","x":"Facture ou avis d'imposition. Si hébergé : attestation + pièce d'identité + justificatif de l'hébergeant."},{"t":"Photo-signature numérique (e-photo)","x":"Cabine agréée ou photographe."},{"t":"Numéro NEPH","x":"Non actif."},{"t":"Notification de la sanction","x":"Imprimé 3F (préfectorale) ou 1F (judiciaire)."},{"t":"Récépissé de remise du permis","x":"Preuve de restitution de votre titre physique."}]},{"t":"Imprimer le CERFA 14880*02","x":"Téléchargez et imprimez le formulaire (inclus dans le pack).","tags":[["Document clé","amber"]],"docs":[{"t":"CERFA 14880*02 (du pack)","x":"À télécharger et imprimer."}]},{"t":"Prendre RDV aux tests psychotechniques","x":"Centre agréé. Les documents à présenter apparaîtront le jour du rendez-vous.","tags":[["Centre agréé","orange"]],"docs":[],"books":-23},{"t":"Prendre RDV chez un médecin agréé","x":"Médecin agréé en ville. Les documents à présenter apparaîtront le jour du rendez-vous.","tags":[["Médecin agréé","green"]],"docs":[],"books":-21}]},{"off":-23,"day":"J−23","accent":"orange","now":false,"exam":"Tests psychotechniques","title":"Tests psychotechniques","tag":["Valables 6 mois","orange"],"desc":"Le passage obligatoire au centre agréé, avant la visite médicale.","demarches":[{"t":"Passer les tests psychotechniques","x":"Rendez-vous au centre agréé avec les documents ci-dessous.","tags":[["Centre agréé","orange"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"2 enveloppes rectangulaires vierges","x":"Format 22 cm × 11 cm."},{"t":"2 timbres pour courrier","x":"À ne pas coller sur les enveloppes."},{"t":"Vos lunettes de vue","x":"Si vous en portez — surtout ne pas les oublier."},{"t":"Documents relatifs à la sanction","x":"Arrêté 3F, document de remise (Réf 44), notification du jugement si judiciaire."},{"t":"Le règlement","x":"Uniquement en chèque ou espèces."}]},{"t":"Récupérer vos résultats","x":"Attestation valable 6 mois, à présenter au médecin.","tags":[["Valables 6 mois","amber"]],"docs":[]}]},{"off":-21,"day":"J−21","accent":"green","now":false,"exam":"Visite médicale","title":"Visite médicale","tag":["Après les tests","green"],"desc":"Le rendez-vous chez le médecin agréé, avec vos résultats de tests.","demarches":[{"t":"Passer la visite médicale","x":"Présentez-vous avec vos résultats de tests et les documents ci-dessous.","tags":[["Médecin agréé","green"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"CERFA 14880*02 pré-rempli non signé","x":"Rempli par vos soins, sans signature."},{"t":"Résultats des tests psychotechniques","x":"Valables 6 mois."},{"t":"L'arrêté de suspension (Réf 3F)","x":"Envoyé par le préfet, ou décision de justice."},{"t":"Le règlement de la consultation","x":"Environ 36 €."},{"t":"Questionnaire médical","x":"À remplir avant le rendez-vous."}]},{"t":"Récupérer l'avis favorable","x":"CERFA 14880*02, mention « Aptitude » cochée.","tags":[["Document clé","amber"]],"docs":[]}]},{"off":-20,"day":"J−20","accent":"blue","now":false,"title":"Finalisation sur l'ANTS","tag":["En ligne","blue"],"desc":"Vous reprenez votre demande et téléversez les pièces.","demarches":[{"t":"Reprendre la démarche ANTS","x":"Reprenez votre demande laissée « en attente ».","tags":[["En ligne","blue"]],"docs":[]},{"t":"Envoyer les documents","x":"Téléversez les pièces ci-dessous.","tags":[["En ligne","blue"]],"docs":[{"t":"Avis médical CERFA 14880*02 favorable","x":"Mention « Aptitude » cochée."},{"t":"Résultats des tests psychotechniques","x":"Valables 6 mois."},{"t":"Récépissé de remise du permis","x":"Preuve de restitution de votre titre physique."}]}]},{"off":0,"day":"Jour J","accent":"green","now":true,"title":"Fin de suspension — ADCS","tag":["ADCS disponible","green"],"desc":"Votre ADCS est disponible : vous pouvez reprendre le volant.","demarches":[{"t":"Récupérer votre ADCS","x":"Téléchargez l'ADCS et gardez ces pièces dans le véhicule.","tags":[["ADCS","green"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"Avis médical CERFA 14880*02 favorable","x":"Mention « Aptitude » cochée."},{"t":"Récépissé de dépôt de demande de permis","x":"Fourni par l'ANTS — à présenter en cas de contrôle."}]}]},{"off":20,"day":"≈ J+20","accent":"purple","now":false,"title":"Réception du permis","tag":["Courrier suivi","purple"],"desc":"Votre nouvelle carte arrive à votre domicile.","demarches":[{"t":"Réception du nouveau permis","x":"Nouvelle carte par lettre suivie, 15 à 20 jours après la fabrication.","tags":[["Courrier suivi","purple"]],"docs":[]}]}];
+var PLAN=[{"fromNotif":15,"day":"≤ 15 j","accent":"red","now":false,"title":"Restituer votre permis — 1ʳᵉ action","tag":["À faire en premier","red"],"desc":"Rendez votre titre physique dans les 15 jours suivant la notification de votre arrêté préfectoral de suspension (Réf 3F). Le chrono de votre suspension ne démarre qu'à partir de cette restitution.","demarches":[{"t":"Restituer votre titre physique","x":"Rendez votre permis à la préfecture ou aux forces de l'ordre, dans les 15 jours suivant la réception de l'arrêté (Réf 3F). Conservez impérativement le récépissé de remise.","tags":[["Récépissé à garder","red"]],"docs":[]}]},{"off":-110,"day":"J−110","accent":"blue","now":false,"title":"Lancement & constitution du dossier","tag":["Départ","blue"],"desc":"Vous créez votre dossier et lancez toutes les prises de rendez-vous.","demarches":[{"t":"Créer votre compte ANTS","x":"Sur ants.gouv.fr, créez votre compte (ou via FranceConnect) et accédez à votre espace.","tags":[["En ligne","blue"]],"docs":[]},{"t":"Lancer la demande de titre","x":"« Demande de titre suite à une mesure de restriction ou de suspension » — Motif : Fin de suspension. Dossier « en attente ».","tags":[["En ligne","blue"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"Justificatif de domicile < 6 mois","x":"Facture ou avis d'imposition. Si hébergé : attestation + pièce d'identité + justificatif de l'hébergeant."},{"t":"Photo-signature numérique (e-photo)","x":"Cabine agréée ou photographe."},{"t":"Numéro NEPH","x":"Non actif."},{"t":"Notification de la sanction","x":"Imprimé 3F (préfectorale) ou 1F (judiciaire)."},{"t":"Récépissé de remise du permis","x":"Preuve de restitution de votre titre physique."}]},{"t":"Imprimer le CERFA 14880*02","x":"Téléchargez et imprimez le formulaire (inclus dans le pack).","tags":[["Document clé","amber"]],"docs":[{"t":"CERFA 14880*02 (du pack)","x":"À télécharger et imprimer."}]},{"t":"Prendre RDV aux tests psychotechniques","x":"Centre agréé. Les documents à présenter apparaîtront le jour du rendez-vous.","tags":[["Centre agréé","orange"]],"docs":[],"books":-98},{"t":"Prendre RDV chez un médecin agréé","x":"Médecin agréé en ville. Les documents à présenter apparaîtront le jour du rendez-vous.","tags":[["Médecin agréé","green"]],"docs":[],"books":-21}]},{"off":-98,"day":"J−98","accent":"orange","now":false,"exam":"Tests psychotechniques","gapAfter":21,"retakeGap":28,"title":"Tests psychotechniques","tag":["Valables 6 mois","orange"],"desc":"Le passage obligatoire au centre agréé, avant la visite médicale. Les résultats officiels arrivent par courrier, comptez jusqu'à 3 semaines. Si c'est défavorable, vous avez encore le temps de les repasser : 2e passage au plus tard à J−70, 3e passage au plus tard à J−42.","demarches":[{"t":"Passer les tests psychotechniques","x":"Rendez-vous au centre agréé avec les documents ci-dessous.","tags":[["Centre agréé","orange"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"2 enveloppes rectangulaires vierges","x":"Format 22 cm × 11 cm."},{"t":"2 timbres pour courrier","x":"À ne pas coller sur les enveloppes."},{"t":"Vos lunettes de vue","x":"Si vous en portez — surtout ne pas les oublier."},{"t":"Documents relatifs à la sanction","x":"Arrêté 3F, document de remise (Réf 44), notification du jugement si judiciaire."},{"t":"Le règlement","x":"Uniquement en chèque ou espèces."}]},{"t":"Récupérer vos résultats","x":"Attestation valable 6 mois, à présenter au médecin.","tags":[["Valables 6 mois","amber"]],"docs":[]}]},{"off":-21,"day":"J−21","accent":"green","now":false,"exam":"Visite médicale","retakeGap":7,"gapAfter":1,"title":"Visite médicale","tag":["Après les tests","green"],"desc":"Le rendez-vous chez le médecin agréé, avec vos résultats de tests.","demarches":[{"t":"Passer la visite médicale","x":"Présentez-vous avec vos résultats de tests et les documents ci-dessous.","tags":[["Médecin agréé","green"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"CERFA 14880*02 pré-rempli non signé","x":"Rempli par vos soins, sans signature."},{"t":"Résultats des tests psychotechniques","x":"Valables 6 mois."},{"t":"L'arrêté de suspension (Réf 3F)","x":"Envoyé par le préfet, ou décision de justice."},{"t":"Le règlement de la consultation","x":"Environ 36 €."},{"t":"Questionnaire médical","x":"À remplir avant le rendez-vous."}]},{"t":"Récupérer l'avis favorable","x":"CERFA 14880*02, mention « Aptitude » cochée.","tags":[["Document clé","amber"]],"docs":[]}]},{"off":-7,"day":"J−7","accent":"blue","now":false,"title":"Finalisation sur l'ANTS","tag":["En ligne","blue"],"desc":"Vous reprenez votre demande et téléversez les pièces.","demarches":[{"t":"Reprendre la démarche ANTS","x":"Reprenez votre demande laissée « en attente ».","tags":[["En ligne","blue"]],"docs":[]},{"t":"Envoyer les documents","x":"Téléversez les pièces ci-dessous.","tags":[["En ligne","blue"]],"docs":[{"t":"Avis médical CERFA 14880*02 favorable","x":"Mention « Aptitude » cochée."},{"t":"Résultats des tests psychotechniques","x":"Valables 6 mois."},{"t":"Récépissé de remise du permis","x":"Preuve de restitution de votre titre physique."}]}]},{"off":0,"day":"Jour J","accent":"green","now":true,"title":"Fin de suspension — ADCS","tag":["ADCS disponible","green"],"desc":"Votre ADCS est disponible : vous pouvez reprendre le volant.","demarches":[{"t":"Récupérer votre ADCS","x":"Téléchargez l'ADCS et gardez ces pièces dans le véhicule.","tags":[["ADCS","green"]],"docs":[{"t":"Pièce d'identité (CNI ou passeport)","x":"En cours de validité."},{"t":"Avis médical CERFA 14880*02 favorable","x":"Mention « Aptitude » cochée."},{"t":"Récépissé de dépôt de demande de permis","x":"Fourni par l'ANTS — à présenter en cas de contrôle."}]}]},{"off":20,"day":"≈ J+20","accent":"purple","now":false,"title":"Réception du permis","tag":["Courrier suivi","purple"],"desc":"Votre nouvelle carte arrive à votre domicile.","demarches":[{"t":"Réception du nouveau permis","x":"Nouvelle carte par lettre suivie, 15 à 20 jours après la fabrication.","tags":[["Courrier suivi","purple"]],"docs":[]}]}];
 
 var JFR=['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
 var MFR=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
@@ -467,6 +467,14 @@ function chkHTML(id,gauge,gkey,it,extra){
 function attemptsOf(mi){var e=state.exams[mi];if(!e||!e.attempts||!e.attempts.length){return [{result:null,at:null}];}return e.attempts;}
 function saveAttempts(mi,arr){if(!state.exams[mi])state.exams[mi]={};state.exams[mi].attempts=arr;save(state);}
 
+function retakeIdeal(mi,k){var m=PLAN[mi];if(!baseFin||m.retakeGap==null)return null;var prev=null;
+  if(k>0){var A=attemptsOf(mi);prev=A[k]&&A[k].at?parseD(A[k].at):null;}
+  if(!prev){var b=bookingDateFor(m.off);prev=b?parseD(b):addDays(baseFin,m.off);}
+  return addDays(prev,m.retakeGap);}
+function retakeRangeHTML(mi,k,chosen){var ideal=retakeIdeal(mi,k);if(!ideal)return '';
+  var h='<div class="bk-range">📆 Fourchette conseillée : entre le '+fmt(addDays(ideal,-5))+' et le '+fmt(addDays(ideal,5))+'</div>';
+  if(chosen&&diffDays(addDays(ideal,5),parseD(chosen))>0)h+='<div class="bk-warn">⚠️ Hors fourchette conseillée : la suite de votre planning est décalée en conséquence.</div>';
+  return h;}
 function confirmHTML(mi,k,att,isLast,examName,visible){
   var show=(visible||att.result!=null)?'':'display:none;';
   var inner="";
@@ -483,7 +491,7 @@ function confirmHTML(mi,k,att,isLast,examName,visible){
     if(isLast){
       var dv=att.nextDate?(' value="'+att.nextDate+'"'):'';
       inner+='<div class="exam-retry">'+
-        '<div class="exam-retry-lbl">📅 Prise de rendez-vous — '+examName+'</div>'+
+        '<div class="exam-retry-lbl">📅 Prise de rendez-vous — '+examName+'</div>'+retakeRangeHTML(mi,k,att.nextDate)+
         '<input type="date" class="exam-retry-date" data-ex="'+mi+'" data-k="'+k+'"'+dv+'>'+
         '<button type="button" class="exam-ok-btn" data-ex="'+mi+'" data-k="'+k+'">✅ Valider la nouvelle date</button>'+
       '</div>';
@@ -494,8 +502,8 @@ function confirmHTML(mi,k,att,isLast,examName,visible){
 
 function bookingFormHTML(mi,di,targetOff){
   var bid="dem_"+mi+"_"+di,bk=state.bookings[bid]||{},rangeTxt,warn="";
-  if(baseFin){var ideal=addDays(baseFin,targetOff);rangeTxt="entre le "+fmt(addDays(ideal,-5))+" et le "+fmt(addDays(ideal,5));
-    if(bk.date){var dev=Math.abs(diffDays(ideal,parseD(bk.date)));if(dev>5)warn='<div class="bk-warn">⚠️ Hors fourchette conseillée : votre fin de procédure est décalée en conséquence.</div>';}
+  if(baseFin){var ideal=addDays(baseFin,targetOff);var er=earliestAfterRetake(targetOff);if(er&&er.getTime()>ideal.getTime())ideal=er;rangeTxt="entre le "+fmt(addDays(ideal,-5))+" et le "+fmt(addDays(ideal,5));
+    if(bk.date&&!bk.reset){var dev=Math.abs(diffDays(ideal,parseD(bk.date)));if(dev>5)warn='<div class="bk-warn">⚠️ Hors fourchette conseillée : votre fin de procédure est décalée en conséquence.</div>';}
   }else{rangeTxt="calculez d&#39;abord vos dates à l&#39;étape 1";}
   function esc(v){return (v||'').replace(/"/g,'&quot;');}
   var validated=!!bk.validated,dis=validated?' disabled':'';
@@ -505,7 +513,7 @@ function bookingFormHTML(mi,di,targetOff){
     '<div class="bk-row"><label>Date</label><input type="date" class="bk-in" data-bk="'+bid+'" data-fld="date" value="'+esc(bk.date)+'"'+dis+'></div>'+
     '<div class="bk-row"><label>Heure</label><input type="time" class="bk-in" data-bk="'+bid+'" data-fld="heure" value="'+esc(bk.heure)+'"'+dis+'></div>'+
     '<div class="bk-row"><label>Adresse / lieu</label><input type="text" class="bk-in" data-bk="'+bid+'" data-fld="lieu" placeholder="Adresse du rendez-vous…" value="'+esc(bk.lieu)+'"'+dis+'></div>'+
-    warn+action+'</div>';
+    (bk.reset&&!validated?'<div class="bk-warn">🔁 Votre rattrapage décale votre visite : reprenez RDV dans la nouvelle fourchette, puis validez pour débloquer la suite.</div>':'')+warn+action+'</div>';
 }
 function demBlocks(m,mi){
   var demKey="dem_"+mi,demHTML="",A=m.exam?attemptsOf(mi):null;
@@ -555,6 +563,8 @@ function retakeBlockHTML(m,mi,k,att){
     confirmHTML(mi,k,att,isLast,m.exam,vis)+'</div>';
 }
 
+function nextOffAfter(off){var n=null;PLAN.forEach(function(mm){if(mm.off!=null&&mm.off>off&&(n===null||mm.off<n))n=mm.off;});return n;}
+function earliestAfterRetake(targetOff){var r=null;PLAN.forEach(function(mm,j){if(mm.gapAfter!=null&&mm.off<targetOff){var e=examEffective(j);if(e){var n=nextOffAfter(mm.off);var d=addDays(parseD(e),mm.gapAfter+(targetOff-n));if(r===null||d.getTime()>r.getTime())r=d;}}});return r;}
 function examPassed(mi){var A=attemptsOf(mi),last=A[A.length-1];return !!(last&&last.result==="oui");}
 function updateLocks(){
   var blocks=document.querySelectorAll('#calendar .dem-block');
@@ -612,7 +622,7 @@ function wireEvents(wrap){
   wrap.querySelectorAll('.exam-retry-date').forEach(function(inp){
     inp.addEventListener("change",function(){
       var mi=+inp.getAttribute("data-ex"),k=+inp.getAttribute("data-k");
-      var A=attemptsOf(mi).slice();A[k].nextDate=inp.value;saveAttempts(mi,A);
+      var A=attemptsOf(mi).slice();A[k].nextDate=inp.value;saveAttempts(mi,A);renderCalendar();recomputeDates();updateGauges();updateCountdown();
     });
   });
   wrap.querySelectorAll('.exam-ok-btn').forEach(function(b){
@@ -621,7 +631,8 @@ function wireEvents(wrap){
       var A=attemptsOf(mi).slice();var nd=A[k].nextDate;
       if(!nd){alert("Merci d'indiquer la nouvelle date de rendez-vous.");return;}
       A[k].nextDate=null;A[k].result="non";A=A.slice(0,k+1);A.push({result:null,at:nd});
-      saveAttempts(mi,A);renderCalendar();recomputeDates();updateGauges();updateCountdown();
+      saveAttempts(mi,A);
+      if(PLAN[mi].gapAfter!=null){PLAN.forEach(function(mm,j){(mm.demarches||[]).forEach(function(dd,di){if(dd.books!=null&&dd.books>PLAN[mi].off){var bid="dem_"+j+"_"+di,bk=state.bookings[bid];var er=earliestAfterRetake(dd.books);if(bk&&bk.date&&er&&parseD(bk.date).getTime()<er.getTime()){bk.validated=false;bk.reset=true;}}});});save(state);}renderCalendar();recomputeDates();updateGauges();updateCountdown();
     });
   });
   wrap.querySelectorAll('.bk-in').forEach(function(inp){
@@ -636,7 +647,7 @@ function wireEvents(wrap){
     b.addEventListener("click",function(){
       var bid=b.getAttribute("data-bk"),bk=state.bookings[bid]||{};
       if(!bk.date||!bk.lieu)return;
-      bk.validated=true;state.bookings[bid]=bk;save(state);
+      bk.validated=true;bk.reset=false;state.bookings[bid]=bk;save(state);
       renderCalendar();recomputeDates();updateGauges();updateCountdown();
     });
   });
@@ -679,7 +690,7 @@ if(state.dates.remise)dRemise.value=state.dates.remise;
 [dNotif,dDuree,dRemise].forEach(function(el){el.addEventListener("change",function(){state.dates={notif:dNotif.value,duree:dDuree.value,remise:dRemise.value};save(state);});});
 
 function examEffective(j){var e=state.exams[j];if(!e||!e.attempts||!e.attempts.length)return null;var last=e.attempts[e.attempts.length-1];return last&&last.at?last.at:null;}
-function bookingDateFor(off){var r=null;PLAN.forEach(function(m,mi){(m.demarches||[]).forEach(function(d,di){if(d.books===off){var b=state.bookings["dem_"+mi+"_"+di];if(b&&b.date)r=b.date;}});});return r;}
+function bookingDateFor(off){var r=null;PLAN.forEach(function(m,mi){(m.demarches||[]).forEach(function(d,di){if(d.books===off){var b=state.bookings["dem_"+mi+"_"+di];if(b&&b.date&&!(b.reset&&!b.validated))r=b.date;}});});return r;}
 function apptDisplay(mi){var m=PLAN[mi];if(m.off!=null){var b=bookingDateFor(m.off);if(b)return b;}return null;}
 function apptEffective(mi){var m=PLAN[mi];if(m.exam){var e=examEffective(mi);if(e)return e;}if(m.off!=null&&baseFin){var b=bookingDateFor(m.off);if(b){var dev=Math.abs(diffDays(addDays(baseFin,m.off),parseD(b)));return dev<=5?null:b;}}return null;}
 function milestoneDate(m,mi){
@@ -687,7 +698,10 @@ function milestoneDate(m,mi){
   var disp=apptDisplay(mi);if(disp)return parseD(disp);
   var best=null;
   PLAN.forEach(function(mm,j){if(mm.off!=null&&mm.off<m.off){var e=apptEffective(j);if(e&&(best===null||mm.off>best.off))best={off:mm.off,date:e};}});
-  if(best){var xd=parseD(best.date);if(xd)return addDays(xd,m.off-best.off);}
+  if(best){var xd=parseD(best.date);if(xd){
+    var bm=null,nextOff=null;PLAN.forEach(function(mm){if(mm.off===best.off)bm=mm;if(mm.off!=null&&mm.off>best.off&&(nextOff===null||mm.off<nextOff))nextOff=mm.off;});
+    if(bm&&bm.gapAfter!=null&&nextOff!=null){var cand=addDays(xd,bm.gapAfter+(m.off-nextOff)),plan=addDays(baseFin,m.off);return cand.getTime()>plan.getTime()?cand:plan;}
+    return addDays(xd,m.off-best.off);}}
   return addDays(baseFin,m.off);
 }
 function recomputeDates(){
